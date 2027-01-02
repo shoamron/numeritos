@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#6d4bc3"/>
+  <circle cx="256" cy="256" r="190" fill="#242044"/>
+
+  <!-- Math sparks -->
+  <g fill="#f9c866">
+    <rect x="84" y="142" width="58" height="14" rx="7"/>
+    <rect x="106" y="120" width="14" height="58" rx="7"/>
+    <circle cx="407" cy="132" r="10"/>
+    <circle cx="376" cy="132" r="10"/>
+    <rect x="374" y="167" width="46" height="12" rx="6" transform="rotate(-32 397 173)"/>
+  </g>
+
+  <!-- Hair and head -->
+  <path d="M167 246c-18-86 22-151 89-151s107 65 89 151l-34 11H201z" fill="#51311f"/>
+  <circle cx="256" cy="186" r="73" fill="#f2b38d"/>
+  <path d="M185 177c3-51 31-83 71-83s69 32 72 83c-25-6-45-20-58-39-24 24-52 36-85 39z" fill="#51311f"/>
+
+  <!-- Helmet -->
+  <path d="M177 164c2-58 32-96 79-96s77 38 79 96l-25-13c-14-33-31-51-54-51s-40 18-54 51z" fill="#a58bd8"/>
+  <path d="M243 67h26v84h-26z" fill="#f9c866"/>
+  <path d="m256 47 26 31-26 20-26-20z" fill="#f9c866"/>
+
+  <!-- Face -->
+  <g fill="#242044">
+    <circle cx="229" cy="188" r="7"/>
+    <circle cx="283" cy="188" r="7"/>
+    <path d="M230 219c16 17 36 17 52 0-7 28-45 28-52 0z"/>
+  </g>
+  <circle cx="215" cy="207" r="10" fill="#e98f83" opacity=".65"/>
+  <circle cx="297" cy="207" r="10" fill="#e98f83" opacity=".65"/>
+
+  <!-- Armor -->
+  <path d="M149 411c8-100 45-155 107-155s99 55 107 155z" fill="#8d70cf"/>
+  <path d="m256 267 35 39-35 35-35-35z" fill="#f9c866"/>
+  <path d="M190 281c14 53 20 96 18 130h-59c8-68 22-111 41-130zM322 281c-14 53-20 96-18 130h59c-8-68-22-111-41-130z" fill="#b4a1e3"/>
+
+  <!-- Shield -->
+  <path d="M247 306c37 24 74 27 111 9v72c0 52-34 87-111 111-77-24-111-59-111-111v-72c37 18 74 15 111-9z" fill="#f2b94f" stroke="#fff1b8" stroke-width="10"/>
+  <path d="M247 332c28 16 55 19 82 10v44c0 36-25 61-82 80-57-19-82-44-82-80v-44c27 9 54 6 82-10z" fill="#6d4bc3"/>
+
+  <!-- Plus symbol -->
+  <rect x="228" y="354" width="38" height="86" rx="9" fill="#fff"/>
+  <rect x="204" y="378" width="86" height="38" rx="9" fill="#fff"/>
+</svg>
